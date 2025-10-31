@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Vocacional de Holland (54 Ítems)</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif; }
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fff9c4, #fff176, #fffde7);
+            display: flex; justify-content: center; align-items: center;
+            padding: 40px; position: relative;
+        }
+        .form-box {
+            background: #ffffffcc; border: 2px solid #000; border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+            padding: 30px; width: 80%; max-width: 800px; z-index: 3;
+        }
+        h2 { text-align:center; font-size:2em; color:#000; margin-bottom:25px; padding:12px; border-bottom:2px solid #000; }
+        table { width:100%; border-collapse:collapse; }
+        td { padding:12px; border:1px solid #000; vertical-align:top; }
+        td:first-child { width:45%; font-weight:bold; background:#fffde7; }
+        input, select {
+            width: 100%; padding: 10px; border: 2px solid #000; border-radius: 6px; font-size: 1em; outline: none;
+        }
+        .radio-wrap { display:flex; gap:16px; align-items:center; }
+        .radio-wrap label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+        input[type="submit"] {
+            background:#1e88e5; color:#fff; border:2px solid #000; cursor:pointer;
+            font-size:1.1em; font-weight:bold; transition:0.3s; width:100%; margin-top:16px;
+        }
+        input[type="submit"]:hover { background:#1565c0; }
+        .section { background:#fff9c4; font-weight:bold; text-align:center; }
+        .note { font-size:.95em; color:#333; padding:8px 0; }
+        .bg-logo { position: fixed; top: 10px; right: 10px; width: 120px; opacity: 0.95; z-index: 1000; }
+    </style>
+</head>
+<body>
+    
+    <div class="form-box">
+        <h2>Test Vocacional de Holland (RIASEC) — 54 Preguntas</h2>
+        <p class="note">Responde <strong>Sí</strong> si te describe o te gustaría hacerlo, o <strong>No</strong> si no te interesa. Completa todos los ítems.</p>
+
+        <form action="resultado.php" method="post">
+            <table>
+                <tr>
+                    <td>Nombre del estudiante</td>
+                    <td><input type="text" name="nombre" placeholder="Nombre y apellidos" required></td>
+                </tr>
+                <tr>
+                    <td>Curso / Grupo</td>
+                    <td><input type="text" name="curso" placeholder="Ej: 11°A / 2° Semestre" required></td>
+                </tr>
+
+               
+                <tr><td colspan="2" class="section">R — Realista</td></tr>
+                
+                <tr>
+                    <td>1. Disfruto trabajar con herramientas, máquinas o reparar cosas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q1" value="R" required> Sí</label>
+                        <label><input type="radio" name="q1" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>2. Prefiero actividades al aire libre y tareas físicas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q2" value="R" required> Sí</label>
+                        <label><input type="radio" name="q2" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>3. Me gusta seguir planos, manuales o instrucciones técnicas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q3" value="R" required> Sí</label>
+                        <label><input type="radio" name="q3" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>4. Me atrae conducir, operar o mantener equipos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q4" value="R" required> Sí</label>
+                        <label><input type="radio" name="q4" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>5. Disfruto armar/desarmar objetos para entender cómo funcionan.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q5" value="R" required> Sí</label>
+                        <label><input type="radio" name="q5" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>6. Prefiero trabajos prácticos más que tareas de oficina.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q6" value="R" required> Sí</label>
+                        <label><input type="radio" name="q6" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>7. Me gusta usar herramientas eléctricas o manuales con precisión.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q7" value="R" required> Sí</label>
+                        <label><input type="radio" name="q7" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>8. Me siento cómodo siguiendo procedimientos de seguridad.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q8" value="R" required> Sí</label>
+                        <label><input type="radio" name="q8" value="0"> No</label>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>9. Me interesan oficios técnicos (mecánica, electricidad, construcción).</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q9" value="R" required> Sí</label>
+                        <label><input type="radio" name="q9" value="0"> No</label>
+                    </td>
+                </tr>
+
+                
+                <tr><td colspan="2" class="section">I — Investigador</td></tr>
+                <tr>
+                    <td>10. Disfruto resolver problemas científicos o matemáticos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q10" value="I" required> Sí</label>
+                        <label><input type="radio" name="q10" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>11. Me gusta analizar datos y buscar patrones.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q11" value="I" required> Sí</label>
+                        <label><input type="radio" name="q11" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>12. Prefiero investigar antes de tomar decisiones.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q12" value="I" required> Sí</label>
+                        <label><input type="radio" name="q12" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>13. Me interesan laboratorios, experimentos o simulaciones.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q13" value="I" required> Sí</label>
+                        <label><input type="radio" name="q13" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>14. Disfruto aprender sobre ciencia, tecnología o ingeniería.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q14" value="I" required> Sí</label>
+                        <label><input type="radio" name="q14" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>15. Me siento bien usando pensamiento lógico y crítico.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q15" value="I" required> Sí</label>
+                        <label><input type="radio" name="q15" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>16. Me gustan los rompecabezas o desafíos intelectuales.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q16" value="I" required> Sí</label>
+                        <label><input type="radio" name="q16" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>17. Me interesa comprender cómo funcionan las cosas a nivel teórico.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q17" value="I" required> Sí</label>
+                        <label><input type="radio" name="q17" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>18. Me veo trabajando en investigación o análisis.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q18" value="I" required> Sí</label>
+                        <label><input type="radio" name="q18" value="0"> No</label>
+                    </td>
+                </tr>
+
+                
+                <tr><td colspan="2" class="section">A — Artístico</td></tr>
+                <tr>
+                    <td>19. Me gusta dibujar, pintar, diseñar o crear cosas nuevas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q19" value="A" required> Sí</label>
+                        <label><input type="radio" name="q19" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>20. Disfruto la música, el teatro, la danza o la escritura creativa.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q20" value="A" required> Sí</label>
+                        <label><input type="radio" name="q20" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>21. Prefiero trabajos con libertad y poca rutina.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q21" value="A" required> Sí</label>
+                        <label><input type="radio" name="q21" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>22. Me atrae comunicar ideas a través de imágenes o historias.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q22" value="A" required> Sí</label>
+                        <label><input type="radio" name="q22" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>23. Tengo buena imaginación y aprecio la originalidad.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q23" value="A" required> Sí</label>
+                        <label><input type="radio" name="q23" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>24. Me gustaría trabajar en diseño, publicidad o medios.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q24" value="A" required> Sí</label>
+                        <label><input type="radio" name="q24" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>25. Disfruto tomar fotos o editar videos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q25" value="A" required> Sí</label>
+                        <label><input type="radio" name="q25" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>26. Me siento cómodo expresando emociones a través del arte.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q26" value="A" required> Sí</label>
+                        <label><input type="radio" name="q26" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>27. Me gusta experimentar con nuevas ideas y estilos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q27" value="A" required> Sí</label>
+                        <label><input type="radio" name="q27" value="0"> No</label>
+                    </td>
+                </tr>
+
+               
+                <tr><td colspan="2" class="section">S — Social</td></tr>
+                <tr>
+                    <td>28. Disfruto ayudar, orientar o enseñar a otras personas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q28" value="S" required> Sí</label>
+                        <label><input type="radio" name="q28" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>29. Me siento bien trabajando en equipo y escuchando a otros.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q29" value="S" required> Sí</label>
+                        <label><input type="radio" name="q29" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>30. Me interesa el bienestar, la salud o la educación.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q30" value="S" required> Sí</label>
+                        <label><input type="radio" name="q30" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>31. Soy paciente y empático con las necesidades de los demás.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q31" value="S" required> Sí</label>
+                        <label><input type="radio" name="q31" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>32. Me gusta coordinar actividades de servicio o voluntariado.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q32" value="S" required> Sí</label>
+                        <label><input type="radio" name="q32" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>33. Me interesa la psicología, orientación o trabajo social.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q33" value="S" required> Sí</label>
+                        <label><input type="radio" name="q33" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>34. Disfruto explicar temas y resolver dudas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q34" value="S" required> Sí</label>
+                        <label><input type="radio" name="q34" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>35. Valoro el trabajo con propósito y impacto social.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q35" value="S" required> Sí</label>
+                        <label><input type="radio" name="q35" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>36. Me gustaría dedicarme a enseñar, orientar o acompañar procesos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q36" value="S" required> Sí</label>
+                        <label><input type="radio" name="q36" value="0"> No</label>
+                    </td>
+                </tr>
+
+                
+                <tr><td colspan="2" class="section">E — Emprendedor</td></tr>
+                <tr>
+                    <td>37. Me gusta liderar proyectos y tomar decisiones.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q37" value="E" required> Sí</label>
+                        <label><input type="radio" name="q37" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>38. Disfruto persuadir e influir en otras personas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q38" value="E" required> Sí</label>
+                        <label><input type="radio" name="q38" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>39. Me interesan los negocios, ventas o marketing.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q39" value="E" required> Sí</label>
+                        <label><input type="radio" name="q39" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>40. Me siento cómodo hablando en público.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q40" value="E" required> Sí</label>
+                        <label><input type="radio" name="q40" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>41. Me gustaría crear una empresa o liderar equipos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q41" value="E" required> Sí</label>
+                        <label><input type="radio" name="q41" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>42. Me atraen los retos y metas ambiciosas.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q42" value="E" required> Sí</label>
+                        <label><input type="radio" name="q42" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>43. Me gusta negociar y alcanzar acuerdos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q43" value="E" required> Sí</label>
+                        <label><input type="radio" name="q43" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>44. Disfruto planear estrategias para lograr objetivos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q44" value="E" required> Sí</label>
+                        <label><input type="radio" name="q44" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>45. Me motiva asumir responsabilidad sobre resultados.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q45" value="E" required> Sí</label>
+                        <label><input type="radio" name="q45" value="0"> No</label>
+                    </td>
+                </tr>
+
+                
+                <tr><td colspan="2" class="section">C — Convencional</td></tr>
+                <tr>
+                    <td>46. Disfruto trabajar con datos, registros o archivos.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q46" value="C" required> Sí</label>
+                        <label><input type="radio" name="q46" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>47. Prefiero tareas ordenadas, con procedimientos claros.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q47" value="C" required> Sí</label>
+                        <label><input type="radio" name="q47" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>48. Me gusta usar hojas de cálculo o sistemas de información.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q48" value="C" required> Sí</label>
+                        <label><input type="radio" name="q48" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>49. Me considero detallista y cuidadoso con la precisión.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q49" value="C" required> Sí</label>
+                        <label><input type="radio" name="q49" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>50. Disfruto clasificar, archivar y mantener el orden.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q50" value="C" required> Sí</label>
+                        <label><input type="radio" name="q50" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>51. Prefiero roles de apoyo administrativo o contable.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q51" value="C" required> Sí</label>
+                        <label><input type="radio" name="q51" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>52. Me siento bien siguiendo normas y calendarios.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q52" value="C" required> Sí</label>
+                        <label><input type="radio" name="q52" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>53. Me gusta gestionar documentos y correspondencia.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q53" value="C" required> Sí</label>
+                        <label><input type="radio" name="q53" value="0"> No</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>54. Me interesan procesos de control y calidad.</td>
+                    <td class="radio-wrap">
+                        <label><input type="radio" name="q54" value="C" required> Sí</label>
+                        <label><input type="radio" name="q54" value="0"> No</label>
+                    </td>
+                </tr>
+            </table>
+
+            <input type="submit" value="Ver resultados">
+        </form>
+    </div>
+</body>
+</html>

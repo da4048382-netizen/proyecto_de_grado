@@ -1,0 +1,1 @@
+SHOW TABLES LIKE 'password_reset_requests';
